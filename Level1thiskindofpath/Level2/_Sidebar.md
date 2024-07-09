@@ -1,6 +1,5 @@
 * [Level1thiskindofpath](./Level1thiskindofpath)
   * [Level2](./Level2)
     * [Level3](./Level3)
-  * [Leve1вотаткаявотпапочка](./Leve1вотаткаявотпапочка)
   * [Level1](./Level1)
 * [Home](./Home)
